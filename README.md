@@ -1,5 +1,3 @@
-# DecodeLabs-AI-Internship
-Artificial Intelligence Internship Projects completed using Python, Scikit-Learn and TensorFlow.
 # DecodeLabs AI Internship Projects
 
 Welcome to my Artificial Intelligence Internship repository. This repository contains all the projects completed as part of my AI Internship at DecodeLabs.
